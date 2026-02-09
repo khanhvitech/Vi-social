@@ -1,0 +1,420 @@
+.container {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+}
+
+/* Overview Section */
+.overviewSection {
+  padding: var(--spacing-4xl) 0;
+  background: #f8fafc;
+}
+
+.overviewGrid {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: var(--spacing-2xl);
+  align-items: start;
+}
+
+/* Stats Bar */
+.statsBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-lg);
+  background: white;
+  padding: var(--spacing-lg);
+  border-radius: var(--border-radius-xl);
+  margin-bottom: var(--spacing-2xl);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.statItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+}
+
+.statIcon {
+  font-size: 1.25rem;
+}
+
+/* Main Content Sections */
+.mainContent h2 {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: var(--spacing-lg);
+  padding-bottom: var(--spacing-sm);
+  border-bottom: 3px solid var(--color-orange);
+  display: inline-block;
+}
+
+.description,
+.instructor,
+.curriculum,
+.features {
+  background: white;
+  padding: var(--spacing-xl);
+  border-radius: var(--border-radius-xl);
+  margin-bottom: var(--spacing-xl);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.description p {
+  color: var(--color-text-light);
+  line-height: 1.8;
+  font-size: var(--font-size-base);
+}
+
+/* Instructor */
+.instructorCard {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+}
+
+.instructorAvatar {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, rgba(249, 115, 22, 0.1) 0%, rgba(251, 191, 36, 0.1) 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+}
+
+.instructorInfo h3 {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+
+.instructorTitle {
+  color: var(--color-orange);
+  font-weight: 600;
+  font-size: var(--font-size-sm);
+  margin-bottom: 4px;
+}
+
+.instructorExp {
+  color: var(--color-text-light);
+  font-size: var(--font-size-sm);
+}
+
+/* Curriculum */
+.curriculumList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.moduleItem {
+  border: 1px solid #e5e7eb;
+  border-radius: var(--border-radius-lg);
+  overflow: hidden;
+}
+
+.moduleHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md) var(--spacing-lg);
+  background: #f8fafc;
+}
+
+.moduleNumber {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: var(--font-size-sm);
+}
+
+.moduleHeader h3 {
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.lessonList {
+  list-style: none;
+  padding: var(--spacing-md) var(--spacing-lg);
+  margin: 0;
+}
+
+.lessonList li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.lessonList li:last-child {
+  border-bottom: none;
+}
+
+.lessonIcon {
+  font-size: 1rem;
+}
+
+/* Features */
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-md);
+}
+
+.featureItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: var(--spacing-md);
+  background: #f8fafc;
+  border-radius: var(--border-radius-lg);
+}
+
+.checkIcon {
+  color: #10B981;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.featureItem span:last-child {
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+}
+
+/* Sidebar */
+.sidebar {
+  position: sticky;
+  top: 100px;
+}
+
+.priceCard {
+  background: white;
+  border-radius: var(--border-radius-xl);
+  padding: var(--spacing-xl);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.courseIcon {
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  margin: 0 auto var(--spacing-lg);
+}
+
+.priceInfo {
+  margin-bottom: var(--spacing-lg);
+}
+
+.originalPrice {
+  display: block;
+  color: #9CA3AF;
+  text-decoration: line-through;
+  font-size: var(--font-size-lg);
+}
+
+.currentPrice {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.discount {
+  display: inline-block;
+  background: #DCFCE7;
+  color: #16A34A;
+  padding: 4px 12px;
+  border-radius: var(--border-radius-full);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.enrollBtn {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  border: none;
+  border-radius: var(--border-radius-lg);
+  color: white;
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: var(--spacing-sm);
+}
+
+.enrollBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(249, 115, 22, 0.3);
+}
+
+.trialBtn {
+  width: 100%;
+  padding: 14px;
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: var(--border-radius-lg);
+  color: var(--color-text);
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: var(--spacing-lg);
+}
+
+.trialBtn:hover {
+  border-color: var(--color-orange);
+  color: var(--color-orange);
+}
+
+.guarantee {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: var(--spacing-md);
+  background: #ECFDF5;
+  border-radius: var(--border-radius-lg);
+  font-size: var(--font-size-sm);
+  color: #059669;
+  margin-bottom: var(--spacing-lg);
+}
+
+.includes {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+.includes li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.includes li:last-child {
+  border-bottom: none;
+}
+
+/* CTA Section */
+.ctaSection {
+  padding: var(--spacing-4xl) 0;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+}
+
+.ctaCard {
+  text-align: center;
+  padding: var(--spacing-3xl);
+}
+
+.ctaCard h2 {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: white;
+  margin-bottom: var(--spacing-sm);
+}
+
+.ctaCard > p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--spacing-xl);
+}
+
+.ctaButtons {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-md);
+}
+
+.ctaPrimary {
+  padding: 16px 40px;
+  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  border: none;
+  border-radius: var(--border-radius-full);
+  color: white;
+  font-weight: 700;
+  font-size: var(--font-size-lg);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.ctaPrimary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(249, 115, 22, 0.4);
+}
+
+.ctaSecondary {
+  padding: 16px 40px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: var(--border-radius-full);
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.ctaSecondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .overviewGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: static;
+  }
+
+  .featureGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .statsBar {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+  }
+
+  .instructorCard {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .ctaButtons {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,67 @@
+.inputWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-md);
+}
+
+.label {
+  font-weight: 600;
+  color: var(--color-gray-800);
+  font-size: var(--font-size-sm);
+}
+
+.required {
+  color: var(--color-orange);
+  margin-left: 2px;
+}
+
+.input,
+.textarea {
+  padding: var(--spacing-md);
+  border: 2px solid var(--color-gray-200);
+  border-radius: var(--border-radius-md);
+  font-size: var(--font-size-base);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  outline: none;
+  width: 100%;
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: var(--color-orange);
+  box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: var(--color-gray-400);
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* Error State */
+.error .input,
+.error .textarea {
+  border-color: #EF4444;
+}
+
+.error .input:focus,
+.error .textarea:focus {
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.errorMessage {
+  color: #EF4444;
+  font-size: var(--font-size-sm);
+}
+
+/* Disabled State */
+.disabled .input,
+.disabled .textarea {
+  background: var(--color-gray-100);
+  cursor: not-allowed;
+}

@@ -123,7 +123,7 @@ const SoftwarePage = () => {
       period: '/tháng',
       popular: true,
       badge: 'All-in-One',
-      color: '#F97316'
+      color: '#e15732'
     },
     {
       id: 6,

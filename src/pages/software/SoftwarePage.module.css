@@ -30,7 +30,7 @@
 }
 
 .gradientText {
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 50%, #2563EB 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 50%, #1da0db 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -133,7 +133,7 @@
 }
 
 .categoryBtn.active {
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   border-color: transparent;
   color: white;
 }
@@ -179,7 +179,7 @@
 }
 
 .cardBadge.popular {
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   color: white;
 }
 
@@ -193,7 +193,7 @@
 .cardIcon {
   width: 60px;
   height: 60px;
-  background: linear-gradient(135deg, var(--card-color, #F97316) 0%, rgba(251, 191, 36, 0.5) 100%);
+  background: linear-gradient(135deg, var(--card-color, #e15732) 0%, rgba(251, 191, 36, 0.5) 100%);
   border-radius: 16px;
   display: flex;
   align-items: center;
@@ -264,7 +264,7 @@
 .currentPrice {
   font-size: 1.75rem;
   font-weight: 700;
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -302,7 +302,7 @@
 .btnPrimary {
   flex: 1;
   padding: 12px 20px;
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   border: none;
   border-radius: var(--border-radius-lg);
   font-size: var(--font-size-sm);
@@ -336,7 +336,7 @@
 
 .bundleBadge {
   display: inline-block;
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   color: white;
   padding: 8px 20px;
   border-radius: var(--border-radius-full);
@@ -387,7 +387,7 @@
 .bundlePrice {
   font-size: 3rem;
   font-weight: 800;
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -400,7 +400,7 @@
 
 .bundleBtn {
   padding: 16px 40px;
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   border: none;
   border-radius: var(--border-radius-full);
   font-size: var(--font-size-lg);
@@ -500,7 +500,7 @@
 }
 
 .faqItem.open .faqIcon {
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   color: white;
 }
 
@@ -528,7 +528,7 @@
 }
 
 .ctaContent {
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 50%, #2563EB 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 50%, #1da0db 100%);
   border-radius: var(--border-radius-2xl);
   padding: var(--spacing-4xl);
   text-align: center;

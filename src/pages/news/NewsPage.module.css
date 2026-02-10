@@ -66,7 +66,7 @@
 }
 
 .categoryTab.active {
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   border-color: transparent;
   color: white;
 }
@@ -159,7 +159,7 @@
   position: absolute;
   top: 16px;
   left: 16px;
-  background: linear-gradient(135deg, #EF4444 0%, #F97316 100%);
+  background: linear-gradient(135deg, #EF4444 0%, #e15732 100%);
   color: white;
   padding: 6px 14px;
   border-radius: var(--border-radius-full);
@@ -419,7 +419,7 @@
 }
 
 .newsletterCard {
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 50%, #2563EB 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 50%, #1da0db 100%);
   border-radius: var(--border-radius-2xl);
   padding: var(--spacing-4xl);
   text-align: center;

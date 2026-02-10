@@ -145,7 +145,7 @@ const TrainingPage = () => {
         'Content calendar hiệu quả'
       ],
       badge: null,
-      color: '#F97316'
+      color: '#e15732'
     }
   ];
 

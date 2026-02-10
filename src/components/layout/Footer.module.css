@@ -14,7 +14,7 @@
   left: 0;
   right: 0;
   height: 4px;
-  background: linear-gradient(90deg, #F97316, #FBBF24, #2563EB, #F97316);
+  background: linear-gradient(90deg, #e15732, #f7bf19, #1da0db, #e15732);
   background-size: 300% 100%;
   animation: gradientMove 4s ease infinite;
 }
@@ -71,7 +71,7 @@
   font-size: var(--font-size-xl);
   margin-bottom: var(--spacing-xs);
   margin-top: 0;
-  background: linear-gradient(90deg, #F97316, #FBBF24);
+  background: linear-gradient(90deg, #e15732, #f7bf19);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -105,13 +105,13 @@
 
 .newsletterForm input:focus {
   outline: none;
-  border-color: #F97316;
+  border-color: #e15732;
   background: rgba(255, 255, 255, 0.1);
 }
 
 .newsletterForm button {
   padding: 12px 28px;
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   border: none;
   border-radius: var(--border-radius-full);
   color: white;
@@ -149,7 +149,7 @@
 .logoIcon {
   width: 56px;
   height: 56px;
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 50%, #2563EB 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 50%, #1da0db 100%);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -166,7 +166,7 @@
 .logoText {
   font-size: var(--font-size-2xl);
   font-weight: 700;
-  background: linear-gradient(90deg, #ffffff 0%, #FBBF24 100%);
+  background: linear-gradient(90deg, #ffffff 0%, #f7bf19 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -211,7 +211,7 @@
 }
 
 .socialLinks a:hover {
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   transform: translateY(-4px);
   box-shadow: 0 8px 25px rgba(249, 115, 22, 0.3);
   border-color: transparent;
@@ -240,7 +240,7 @@
   left: 0;
   width: 40px;
   height: 3px;
-  background: linear-gradient(90deg, #F97316, #FBBF24);
+  background: linear-gradient(90deg, #e15732, #f7bf19);
   border-radius: var(--border-radius-full);
 }
 
@@ -268,12 +268,12 @@
   content: '';
   width: 0;
   height: 2px;
-  background: linear-gradient(90deg, #F97316, #FBBF24);
+  background: linear-gradient(90deg, #e15732, #f7bf19);
   transition: width 0.3s ease;
 }
 
 .linkList a:hover {
-  color: #FBBF24;
+  color: #f7bf19;
   transform: translateX(8px);
 }
 
@@ -314,11 +314,11 @@
 
 .contactItem:hover {
   background: rgba(249, 115, 22, 0.2);
-  color: #FBBF24;
+  color: #f7bf19;
 }
 
 .contactItem i {
-  color: #F97316;
+  color: #e15732;
 }
 
 .copyright {
@@ -327,7 +327,7 @@
 }
 
 .copyright a {
-  color: #FBBF24;
+  color: #f7bf19;
   text-decoration: none;
 }
 

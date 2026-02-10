@@ -85,7 +85,7 @@ const FloatingSidebar = ({ onOpenConsult }) => {
         {/* Consult Button */}
         <motion.button
           className={styles.socialBtn}
-          style={{ backgroundColor: '#F97316' }}
+          style={{ backgroundColor: '#e15732' }}
           onClick={onOpenConsult}
           initial={{ opacity: 0, x: 50 }}
           animate={{ opacity: 1, x: 0 }}

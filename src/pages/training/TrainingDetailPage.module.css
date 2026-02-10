@@ -130,7 +130,7 @@
 .moduleNumber {
   width: 32px;
   height: 32px;
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   color: white;
   border-radius: 50%;
   display: flex;
@@ -237,7 +237,7 @@
   display: block;
   font-size: 2.5rem;
   font-weight: 800;
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -257,7 +257,7 @@
 .enrollBtn {
   width: 100%;
   padding: 16px;
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   border: none;
   border-radius: var(--border-radius-lg);
   color: white;
@@ -358,7 +358,7 @@
 
 .ctaPrimary {
   padding: 16px 40px;
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   border: none;
   border-radius: var(--border-radius-full);
   color: white;

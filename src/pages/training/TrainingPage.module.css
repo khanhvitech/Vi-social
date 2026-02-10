@@ -29,7 +29,7 @@
 }
 
 .gradientText {
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 50%, #2563EB 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 50%, #1da0db 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -127,7 +127,7 @@
 }
 
 .categoryBtn.active {
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   border-color: transparent;
   color: white;
 }
@@ -174,7 +174,7 @@
   position: absolute;
   top: 16px;
   left: 16px;
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   color: white;
   padding: 6px 14px;
   border-radius: var(--border-radius-full);
@@ -188,7 +188,7 @@
   right: 20px;
   width: 50px;
   height: 50px;
-  background: var(--card-color, #F97316);
+  background: var(--card-color, #e15732);
   border-radius: 12px;
   display: flex;
   align-items: center;
@@ -290,7 +290,7 @@
 
 .courseBtn {
   padding: 10px 20px;
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   border-radius: var(--border-radius-lg);
   color: white;
   font-weight: 600;
@@ -337,7 +337,7 @@
 
 .ctaPrimary {
   padding: 16px 40px;
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   border-radius: var(--border-radius-full);
   color: white;
   font-weight: 700;

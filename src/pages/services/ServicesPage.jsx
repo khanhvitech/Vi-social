@@ -63,7 +63,7 @@ const services = [
       'Marketing TikTok, Instagram'
     ],
     link: '/services/other',
-    color: '#F97316'
+    color: '#e15732'
   }
 ];
 

@@ -164,7 +164,7 @@
   justify-content: center;
   gap: 10px;
   padding: 16px 32px;
-  background: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+  background: linear-gradient(135deg, #e15732 0%, #f7bf19 100%);
   border: none;
   border-radius: var(--border-radius-lg);
   font-size: var(--font-size-lg);
